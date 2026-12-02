@@ -84,6 +84,7 @@ TrajectoryRequestBatch = TaskRequestBatch | PreferenceRequestBatch
 
 
 class RewardShapingComponents(TypedDict):
+    loop_judge: NotRequired[float]
     passthrough: float
     non_termination: float
     overlong: float
