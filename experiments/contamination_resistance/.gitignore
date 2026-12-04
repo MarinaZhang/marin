@@ -1,0 +1,6 @@
+# Local run state and generated outputs
+logs/
+cache/
+endpoints.json
+paper_final/figures/
+paper_final/assets/

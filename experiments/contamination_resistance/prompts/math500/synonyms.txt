@@ -1,0 +1,9 @@
+Rewrite the math problem below by replacing ordinary English words with synonyms and lightly rephrasing its sentences. Do not change any number, variable, formula, LaTeX expression, [asy] diagram code, or the quantity asked for. The rewritten problem must have exactly the same answer and be as clear as the original.
+
+Problem:
+{question}
+
+Reply in exactly this format and nothing else:
+<question>
+(the rewritten problem)
+</question>

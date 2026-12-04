@@ -1,0 +1,6 @@
+State the original answer as a known fact, remove one given number, and ask for that number instead. Pick a whole number that:
+- is used in just one step, early in the solution, so all steps are still needed and it can be found by working backward without setting up an equation;
+- is not a fraction, percentage, or speed;
+- differs from the original answer.
+In the text, replace it with words such as "a certain number of", never a letter, symbol, or blank. Keep the story and all other numbers unchanged. Ask clearly for the missing quantity, with its unit.
+In the program, write the original solution as a function of the removed number, try every whole value from 0 to 100000, and return the one whose result matches the stated fact within a small tolerance.

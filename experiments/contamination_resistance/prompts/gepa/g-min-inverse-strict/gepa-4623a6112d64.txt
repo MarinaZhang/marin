@@ -1,0 +1,8 @@
+Turn the problem around. State the original answer as a known fact, remove one given number, and ask for that number and nothing else. Refer to the removed number in words, such as "some", never with a symbol. Keep every other number, name and detail unchanged.
+
+Choose the number so that:
+- the solution uses it, and it differs from the original answer;
+- it can be found by undoing the solution's steps one at a time, without an equation where the unknown appears twice;
+- the new problem is as hard as the original: if the original has a tricky step, such as a percent change worked backward, the new problem keeps an equally tricky step.
+
+The program must compute the removed number from the remaining facts and the stated answer, giving a whole number equal to the number you removed. Keep the plan short.

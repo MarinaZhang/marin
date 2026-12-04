@@ -1,0 +1,8 @@
+Turn the problem around. State the original answer as a known fact, in a full sentence that reuses the original question's wording and exact value. Remove one given number, write "some" in its place, and ask for it. Keep the story and every other number and detail unchanged.
+
+Choose the number so the new problem is no harder than the original:
+- It is a count or amount that the solution uses, not a percentage, a fraction, or a common fact such as days in a week.
+- Prefer one that is not later divided or taken as a fraction or percentage.
+- Its value differs from the original answer.
+
+The question must say clearly which quantity, at which moment, it asks for, and it must have exactly one whole-number answer. In the program, start from the stated answer, undo the solution's steps, and end with round() of the result.

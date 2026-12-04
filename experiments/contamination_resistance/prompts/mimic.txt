@@ -1,0 +1,24 @@
+You are a question-writer expert.
+Please mimic the provided correct example to generate *one different* but high-quality and *correct* sample.
+
+Example problem:
+{question}
+
+Example solution:
+{solution}
+
+Requirements:
+- The new problem must be a different grade-school math word problem that is similar to the example: the same kind of problem, in a similar style, of similar length and difficulty.
+- Guarantee that your generated sample is correct. The problem must be self-contained and unambiguous, must end with one question asking for a single number, and its answer must be a whole number.
+
+Then write a Python function solve() that takes no arguments, computes the answer to YOUR new problem step by step from its numbers, and returns it. Use only arithmetic: no imports and no print.
+
+Reply in exactly this format and nothing else:
+<question>
+(the new problem)
+</question>
+<program>
+def solve():
+    ...
+    return answer
+</program>

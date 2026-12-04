@@ -1,0 +1,13 @@
+First decide whether the math problem below is set in a story: it mentions people, animals, everyday objects, places or events (for example, a student buying apples). A problem stated only with numbers, symbols, equations, functions, sequences or geometric figures (points, lines, triangles, circles) is not set in a story, even if it could be.
+
+If it is not set in a story, reply only:
+<story>no</story>
+
+If it is, rewrite it with a completely different story: new characters, setting and objects. Keep every number, mathematical relationship, formula and the quantity asked for exactly the same, so the answer does not change. Reply in exactly this format:
+<story>yes</story>
+<question>
+(the problem with its new story)
+</question>
+
+Problem:
+{question}

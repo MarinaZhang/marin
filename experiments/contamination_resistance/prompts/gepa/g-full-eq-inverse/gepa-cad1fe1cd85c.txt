@@ -1,0 +1,10 @@
+Turn the problem around: delete one number written in the problem and ask for it instead.
+
+Pick a number that:
+- is a whole-number count or amount, not a percentage, fraction or rate;
+- is different from the original answer;
+- is used in only one step of the solution, so it can be found by undoing steps without an equation.
+
+Keep the story and all other facts unchanged. Replace the chosen number with a word like "some", so it appears nowhere in the new problem. Delete the original question and state its answer as a fact instead, using the question's wording. End with one question that asks for the deleted number and names exactly what it counted.
+
+In the program, set the answer to the deleted number's value from the original problem. Check that the solution's steps then give the original answer, and print the deleted number.

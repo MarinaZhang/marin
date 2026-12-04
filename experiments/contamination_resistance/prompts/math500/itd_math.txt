@@ -1,0 +1,33 @@
+**General Task Description**
+You are given the following information:
+- Question: <QUESTION>
+- Answer: <ANSWER>
+- Reference examples: <EXAMPLE_LIST>
+   - Each example has two parts: [BEFORE MODIFICATION] (the original question and answer) and [AFTER MODIFICATION] (the paraphrased question and answer).
+
+**Task Instructions**
+- Your task involves revising the stems of fill-in-the-blank math questions. For added diversity, this rewrite is not a direct synonym replacement;
+  you can change scenes and entities—like replacing eggs with candies—as long as the numbers, operational logic, and final answers remain unchanged, without altering the difficulty level.
+  The primary goal is to rephrase each question's stem—the main question or statement—in a way that retains the precision needed for the correct fill-in response.
+  Ensure that the semantics of the question stems are consistent before and after the rewrite.
+  The revised version should not introduce biases or clues that could unfairly simplify the question.
+  It should be clear, concise, and maintain the original context and complexity.
+  Furthermore, the rewritten stem should facilitate a step-by-step problem-solving process without affecting the expected mathematical solution, allowing changes to names as long as they do not confuse the identities of the characters involved.
+
+**Reference Examples (<EXAMPLE_LIST>)**
+1. [BEFORE MODIFICATION]: "QUESTION": "Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?",
+                          "ANSWER": "Natalia sold 48/2 = <<48/2=24>>24 clips in May. Natalia sold 48+24 = <<48+24=72>>72 clips altogether in April and May. #### 72"
+   [AFTER MODIFICATION]: {"OUTPUT_QUESTION": "In March, Marco gathered 48 seashells at the beach, and in April, he collected half as many. How many seashells did Marco collect in total during March and April?",
+                          "OUTPUT_ANSWER": "Marco collected 48/2 = 24 seashells in May. Marco collected 48 + 24 = 72 seashells altogether in April and May. #### 72"}
+2. [BEFORE MODIFICATION]: "QUESTION": "Weng earns $12 an hour for babysitting. Yesterday, she just did 50 minutes of babysitting. How much did she earn?",
+                          "ANSWER": "Weng earns 12/60 = $«12/60=0.2»0.2 per minute. Working 50 minutes, she earned 0.2 x 50 = $«0.2*50=10»10. #### 10"
+   [AFTER MODIFICATION]: {"OUTPUT_QUESTION": "Each day, Kevin's bees produce 16 tablespoons of honey. He uses three tablespoons to sweeten his morning tea and four to make energy bars for his hiking group. He sells the leftover honey at the local co-op for $2 per tablespoon. How much money does Kevin earn daily from selling honey at the co-op?",
+                          "OUTPUT_ANSWER": "Kevin sells 16 - 3 - 4 = «16-3-4=9»9 tablespoons of honey a day. He earns 9 * 2 = $«9*2=18»18 every day at the local co-op. #### 18"}
+
+**Input to Modify**
+<QUESTION>: {question}
+<ANSWER>: {solution}
+
+**Start Modifying**
+Please start your task! Your response should be formatted in JSON format with the key name of "OUTPUT_QUESTION" and "OUTPUT_ANSWER" (i.e., {"OUTPUT_QUESTION": revised question, "OUTPUT_ANSWER": revised answer}).
+Do not generate explanations and other content! Only output the {"OUTPUT_QUESTION": revised question, "OUTPUT_ANSWER": revised answer} in JSON format!

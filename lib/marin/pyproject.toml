@@ -199,6 +199,9 @@ datakit = [
     "duckdb>=1.0.0",
 ]
 
+# MATH answer grading (experiments/contamination_resistance/math_answer_grading.py).
+math = ["pylatexenc", "sympy"]
+
 [[tool.uv.index]]
 name = "marin-resiliparse"
 url = "https://marin-community.github.io/chatnoir-resiliparse/simple"

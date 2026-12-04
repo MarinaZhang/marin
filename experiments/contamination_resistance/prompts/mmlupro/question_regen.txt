@@ -1,0 +1,13 @@
+Below is a multiple-choice question with its options and its correct answer.
+
+Write a new question that tests the same knowledge but is not a rewording of this one: use a different scenario, example, angle or framing. The same options, in the same order, remain the answer choices, and the same option must be the single correct answer; every other option must be wrong for the new question. Do not mention the options or the answer in the question.
+
+Question:
+{question}
+
+Options:
+{options}
+
+Correct answer: {letter}. {answer_text}
+
+Return only the new question between <question> and </question>.

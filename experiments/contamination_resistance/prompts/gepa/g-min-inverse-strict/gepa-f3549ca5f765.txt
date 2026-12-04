@@ -1,0 +1,1 @@
+Turn the problem around. State the original answer as a known fact, remove one of the given numbers, and ask for that number instead. Choose a number that the solution actually uses, so that finding it needs about as many steps as the original. Keep the story and all other facts and details. The problem must have exactly one whole-number answer.

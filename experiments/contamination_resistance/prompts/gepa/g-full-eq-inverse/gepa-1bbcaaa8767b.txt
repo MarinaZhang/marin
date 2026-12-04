@@ -1,0 +1,11 @@
+Remove one number written in the problem and ask for it instead.
+
+Pick a number that:
+- is a count or amount, not a percentage, fraction or rate;
+- appears only once in the problem;
+- is not equal to the original answer;
+- can be found by undoing the solution's steps one at a time, without an equation.
+
+Write the complete new problem, keeping the story and all other facts unchanged. Replace the removed number with words like "some", never "?" or a blank. Delete the original question; instead state its answer as a fact, using the question's wording. End with one question asking for the removed number.
+
+In the program, undo the solution's steps to get the removed number, round it to a whole number, and check that putting it back gives the original answer.

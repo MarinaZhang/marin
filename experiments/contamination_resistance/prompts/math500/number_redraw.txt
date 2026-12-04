@@ -1,0 +1,17 @@
+Change the numbers in the math problem below to new values so that it becomes a new instance of the same problem: same wording, same structure, same method of solution, similar difficulty, and a single well-defined answer. Change at least one number that affects the answer. Edit [asy] diagram code only where it shows a changed number. Then solve the new problem step by step and give its exact final answer.
+
+If no number can change without breaking the problem, reply only <invalid/>.
+
+Problem:
+{question}
+
+Reply in exactly this format and nothing else:
+<question>
+(the new problem)
+</question>
+<solution>
+(step-by-step solution of the new problem)
+</solution>
+<answer>
+(the final answer only, in LaTeX)
+</answer>

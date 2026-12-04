@@ -1,0 +1,9 @@
+Turn the problem around. Pick one given number that the solution uses and remove it. State the original answer as a known fact, using the wording of the original question. Then ask for the removed number. Keep the story and all other facts and details unchanged.
+
+Pick a number that:
+- is a count or amount, not a percentage, fraction or rate;
+- is different from the original answer;
+- can be found by undoing the solution's steps in reverse order, one simple operation at a time, without setting up an equation;
+- gives the new problem exactly one whole-number answer.
+
+In the program, compute the removed number by undoing the solution's steps. Round the final result to a whole number to avoid floating-point errors. Then check that putting the number back gives the original answer.
