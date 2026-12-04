@@ -32,7 +32,7 @@ SERIALIZED_CHAT_FORMAT = {
 
 
 def packed_manifest(manifest: dict[str, Any], *, pack: int, pack_lookahead_window: int) -> dict[str, Any]:
-    """Return ``manifest`` with every component packed into full sequences.
+    """Enable document packing for every cached component in ``manifest``.
 
     The exp3-data-mix releases store one document per cache row in the prebuilt format, which
     Levanter serves one row per sequence. Chat sources become serialized chat, which packs up to

@@ -92,7 +92,6 @@ logger = logging.getLogger(__name__)
 SFT_WANDB_PROJECT = "marin_moe_sft"
 # CoreWeave copies of gs://marin-us-central2/grug_sft/stores/full-ab-packed-2026.09.29.json, the 10.05 stores.
 SFT_STORES_MANIFEST = Path(__file__).with_name("hero_sft_stores_2026_09_29.json")
-SFT_TOKENIZER = SFT_MIX_TOKENIZER
 # The 10.05 run's 64,000-sequence mixture blocks, rounded up to whole training steps.
 SFT_TARGET_BLOCK_SIZE = 64_000
 SFT_COMPONENT_PREFIX = "sft/source/"
@@ -134,8 +133,8 @@ def load_sft_stores(manifest: Path = SFT_STORES_MANIFEST) -> dict[str, SftStore]
     stores = {name: SftStore(**record) for name, record in raw["stores"].items()}
     context = HERO_MODEL_CONFIG.max_seq_len
     for name, store in stores.items():
-        if store.tokenizer != SFT_TOKENIZER:
-            raise ValueError(f"{name} uses tokenizer {store.tokenizer}, expected {SFT_TOKENIZER}")
+        if store.tokenizer != SFT_MIX_TOKENIZER:
+            raise ValueError(f"{name} uses tokenizer {store.tokenizer}, expected {SFT_MIX_TOKENIZER}")
         if store.max_length != context:
             raise ValueError(f"{name} is packed at {store.max_length}, expected {context}")
         if store.packed_sequences <= 0:
@@ -320,7 +319,7 @@ def sft_data_config(
     components.update(validation)
     stages = [(step, {**weights, **{name: 0.0 for name in validation}}) for step, weights in stages]
     return LmDataConfig(
-        tokenizer=SFT_TOKENIZER,
+        tokenizer=SFT_MIX_TOKENIZER,
         cache_dir=None,
         components=components,
         train_weights=stages,
@@ -333,7 +332,7 @@ def sft_data_config(
     )
 
 
-def special_token_init(start_step: int, tokenizer_path: str = SFT_TOKENIZER) -> SpecialTokenInit:
+def special_token_init(start_step: int, tokenizer_path: str = SFT_MIX_TOKENIZER) -> SpecialTokenInit:
     """The seven chat-token reseeds, checked against the SFT tokenizer."""
     tokenizer = load_tokenizer(tokenizer_path)
     anchors = tuple(tuple(tokenizer.encode(text, add_special_tokens=False)) for _, text in SPECIAL_TOKEN_ANCHORS)
@@ -418,7 +417,7 @@ def build_sft_run(
         raise ValueError("prepared_data and updates must be set together")
     if prepared_data is not None and replay_fraction != 0:
         raise ValueError("prepared_data carries its own mixture, so replay_fraction must be 0")
-    if prepared_data is not None and prepared_data.tokenizer != SFT_TOKENIZER:
+    if prepared_data is not None and prepared_data.tokenizer != SFT_MIX_TOKENIZER:
         raise ValueError("prepared_data.tokenizer must match the Mochi SFT tokenizer")
     if muon_lr <= 0 or adam_lr <= 0:
         raise ValueError("learning rates must be positive")
